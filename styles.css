@@ -1,0 +1,120 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+header{
+    top: 0;
+    background-color: black;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+h2{
+    text-align: center;
+    color: white;
+}
+
+main{
+    display: flex;
+    gap: 20px;
+}
+
+#formulariotitulo{
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    font-size: 25px;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+
+h4{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    color: black;
+    text-decoration: underline;
+}
+
+#formulario, #listacontenedor {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 50%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 50%;
+    padding: 10px;
+    margin-top: 20px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#listatitulo {
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+    font-size: 25px;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 5px;
+}
+
+#listaAlumnos {
+    margin-top: 20px;
+}
+
+.alumno {
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.aprobado {
+    background-color: #d4edda;
+}
+
+.desaprobado {
+    background-color: #f8d7da;
+}
+
+#error {
+    color: red;
+}
+
+footer{
+    padding: 10px;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    background-color: black;
+    margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+}

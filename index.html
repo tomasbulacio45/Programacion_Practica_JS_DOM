@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TRABAJO PRACTICO DOM - JS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Trabajo Practico DOM - JS</h1>
+        <h2>Gestión de Alumnos</h2>
+    </header>
+    <main>
+        <section id="formulario">
+            <form id="formAlumno">
+                <h3 id="formulariotitulo">Formulario: </h3>
+                <h4>Ingrese el nombre del Alumno:</h4>
+                <input type="text" id="nombre" placeholder="Nombre">
+                <h4>Ingrese la edad del Alumno:</h4>
+                <input type="number" id="edad" placeholder="Edad" min="0" max="100">
+                <h4>Ingrese las notas del Alumno separadas por comas:</h4>
+                <input type="text" id="notas" placeholder="Notas (ej: 6,8,9)">
+                <br>
+                <button type="submit">Agregar</button>
+            </form>
+        </section>
+       
+
+        <p id="error"></p>
+        <section id="listacontenedor">
+            <h3 id="listatitulo">Lista de alumnos</h3>
+            <div id="listaAlumnos"></div>
+
+            <h3 id="estadisticas"></h3>
+        </section>
+     
+    </main>
+    <footer>
+        <p>&copy; 2026 Gestión de Alumnos. Todos los derechos reservados.</p>
+        <P>Bulacio Ignacio Tomás</P>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
